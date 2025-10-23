@@ -1,0 +1,27 @@
+/* style.css */
+
+/* Mengatur tinggi gambar carousel agar seragam */
+.carousel-item img {
+  height: 400px; /* Anda bisa sesuaikan tinggi ini */
+  object-fit: cover; /* Membuat gambar menutupi area tanpa distorsi */
+  filter: brightness(
+    0.8
+  ); /* Sedikit menggelapkan gambar agar teks caption terbaca */
+}
+
+/* Mengatur tinggi gambar card agar seragam */
+.card-img-top {
+  height: 200px; /* Anda bisa sesuaikan tinggi ini */
+  object-fit: cover; /* Menyesuaikan gambar agar pas di card */
+}
+
+/* Memberi sedikit style pada logo */
+.logo {
+  border: 2px solid #333;
+  padding: 2px 10px;
+}
+
+/* Style untuk navigasi utama */
+.main-nav {
+  background-color: #f8f9fa; /* Warna default bg-light */
+}
